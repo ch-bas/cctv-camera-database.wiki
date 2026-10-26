@@ -16,7 +16,7 @@ Datasheets quote low-light sensitivity in very different ways, so a value is rec
 ### What does `ndaa_compliant` mean?
 Whether the camera may be used under US NDAA Section 889 rules, according to an official statement:
 - `true`: the manufacturer states it, either on a compliance list, as a brand-wide declaration, or in that model's datasheet.
-- `false`: the brand is named in Section 889 (Hikvision, Dahua and their sub-brands).
+- `false`: the brand is named in Section 889 (Hikvision, Dahua and their sub-brands), or the manufacturer publishes a compliance list and this model isn't on it (for example ACTi).
 - **omitted**: there is no official statement either way. That is not the same as non-compliant.
 
 NDAA status is set by brand or model list, not by the hardware specs, so always confirm with the vendor for procurement.

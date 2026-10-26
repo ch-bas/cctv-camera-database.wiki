@@ -11,10 +11,22 @@ The data itself lives in this repo. The website at **[cctv-database.com](https:/
 | Understand a field, a missing value or an "alias" | [FAQ](FAQ) |
 | Tell us a config worked (or didn't) on my camera | [Reporting a Working Config](Reporting-a-Working-Config) |
 
+## Using the website
+
+| Page | What it covers |
+|---|---|
+| [Search and Filters](Website-Search-and-Filters) | the home page search, every filter, sorting, columns, the quick-view panel, export, the Brands pages |
+| [Camera Pages](Website-Camera-Pages) | everything on a camera's page: specs, configs, the "Did this configuration work?" box, sources, redirects |
+| [Comparing Cameras](Website-Comparing-Cameras) | side-by-side comparison, **Show only differences**, sharing a comparison |
+| [Tools and Feeds](Website-Tools-and-Feeds) | Frigate configs list, RTSP directory, Recently added, RSS, the API page, Contribute, theme, privacy |
+| [Offline Viewer and QA Tool](Offline-Viewer-and-QA-Tool) | browse the dataset with no internet (`docs/demo.html`) and check data before a PR (`tools/qa.html`) |
+
 ## Contributing
 
 - **Missing camera?** Open an [Add a camera](../issues/new/choose) issue. No coding is needed: give the brand, the model and a link to the official datasheet.
 - **Wrong value?** Open a [Correct an existing entry](../issues/new/choose) issue with the datasheet link that shows the right value.
+- **Researching a brand?** [Brand Sourcing Notes](Brand-Sourcing-Notes) says where each maker's official datasheets live and what to watch for. [Brands Wanted and Not Addable](Brands-Wanted-and-Not-Addable) lists what's been researched and why it couldn't be added.
+- **Built something with the data?** It may already be on [Projects Using the Dataset](Projects-Using-the-Dataset); if not, tell us.
 - **Code or data PRs:** see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) and [INGEST-METHODOLOGY.md](../blob/main/INGEST-METHODOLOGY.md).
 
 ## Reference docs in the repo

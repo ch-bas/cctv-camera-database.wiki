@@ -2,11 +2,17 @@ Most camera configs in the dataset are generated from the manufacturer's documen
 
 Reports that a config **didn't** work are just as useful: they're how wrong paths get fixed.
 
-## The quick way (website)
+## The quick way: on the website (no GitHub account needed)
 
-On the camera's page at [cctv-database.com](https://www.cctv-database.com), click **"generated · untested — verify it →"** next to the Frigate config. It opens the report form described below; fill in the brand and model from the page.
+On the camera's page at [cctv-database.com](https://www.cctv-database.com), scroll to **Did this configuration work?** under the Frigate config:
 
-## The GitHub way
+1. Click **Yes, it works** or **No, it doesn't**.
+2. Optionally add your software version, the stream you used (Main / Sub), what you changed or what went wrong, and a name or handle for credit.
+3. Complete the captcha and click **Submit report**. The report is filed for review; you'll get a **Track on GitHub →** link when one is available.
+
+Prefer GitHub? The same box has **Open a prefilled issue instead →**, which opens the issue below with the camera, its id and the config version already filled in. The **generated · untested — verify it →** link next to the config opens the blank GitHub form.
+
+## On GitHub
 
 1. Open **[New issue](../issues/new/choose)** and choose **✅ Verify a Frigate config**.
 2. Fill in:
