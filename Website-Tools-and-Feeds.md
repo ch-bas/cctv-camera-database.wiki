@@ -22,6 +22,9 @@ The Frigate configs, RTSP and Recently added pages each have a search box. Press
 
 ## Frigate configs
 
+![The Frigate configs page](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/frigate-configs.png)
+
+
 **https://www.cctv-database.com/frigate-configs/**
 
 This page lists every camera that has a Frigate config: either a ready-to-copy RTSP URL template, or a community-verified config (some verified configs use go2rtc instead of a plain RTSP URL). The intro and two stat cards show how many are **Configs ready to use** and how many are **Community verified**.
@@ -41,6 +44,9 @@ The green box at the bottom, **Run one of these cameras in Frigate?**, has a **V
 
 ## RTSP reference
 
+![The RTSP reference](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/rtsp.png)
+
+
 **https://www.cctv-database.com/rtsp/**
 
 A directory of RTSP stream paths for each brand. It uses the same brand-level data as [`data/rtsp-patterns.json`](../blob/main/data/rtsp-patterns.json) (see [Stream URLs by Brand](Stream-URLs-by-Brand)).
@@ -52,6 +58,9 @@ A directory of RTSP stream paths for each brand. It uses the same brand-level da
 - **Submit an RTSP path**: at the bottom, under "Know a working path we don't list?". It opens a GitHub issue for adding a new path.
 
 ### A brand's RTSP page (`/rtsp/<brand>/`)
+
+![A brand's RTSP page (Hikvision)](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/rtsp-brand.png)
+
 
 For a **verified** brand, the page shows:
 
@@ -70,6 +79,9 @@ For a brand with **no official path**, the page says so plainly and suggests **O
 All snippets use the placeholders `admin`, `password` and `192.168.1.100`. Replace them with your camera's login and IP address. Every brand page ends with a **Report an error** link to GitHub.
 
 ## Recently added
+
+![Recently added](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/recent.png)
+
 
 **https://www.cctv-database.com/recent/**
 
@@ -126,6 +138,9 @@ Each article page shows the title, date and hero image, followed by the article 
 The **Articles** link in the header and footer only appears when at least one article is published.
 
 ## Contribute (no GitHub account needed)
+
+![The Contribute page](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/contribute.png)
+
 
 **https://www.cctv-database.com/contribute/**
 
@@ -193,3 +208,5 @@ The site uses a **dark theme by default**. The sun/moon button in the header swi
 - **https://www.cctv-database.com/llms.txt** is a plain-text guide to the site for language-model tools. It covers the core tools, the data and API endpoints, how page URLs are formed (`/camera/{id}/`, `/brand/{slug}/`, `/rtsp/{brand_id}/`, always with a trailing slash), a list of every verified RTSP reference, the brands, the articles, and licensing and citation.
 - **https://www.cctv-database.com/sitemap.xml** is a sitemap index that links to separate sitemaps for pages, articles, brands and cameras.
 - `robots.txt` allows every crawler and points to the sitemap.
+
+_Screenshots taken October 2026; counts and layout may have changed since._

@@ -9,6 +9,9 @@ There are two ways to compare:
 
 ## The Compare page
 
+![Comparing three cameras](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/compare.png)
+
+
 Open https://www.cctv-database.com/compare/ (it's **Compare** in the site header and footer, and the **Compare cameras** button on the homepage).
 
 ### Adding cameras
@@ -61,6 +64,9 @@ Above the table, a line such as *"7 specs differ (marked in the left margin) · 
 - rows where every camera has the **same** value are dimmed.
 
 ### Show only differences
+
+!["Show only differences" on: only the rows where the cameras differ remain](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/compare-differences.png)
+
 Tick **Show only differences** (to the right of that line) to hide every identical row and keep just the ones that set the cameras apart. Untick it to bring the full table back. A group with no differing rows disappears completely while the toggle is on.
 
 ### Hidden empty rows
@@ -98,3 +104,5 @@ The quick compare covers a shorter list of specs (brand, model, type, resolution
 ## Tips
 - To compare cameras from one brand, start on that brand's page (from https://www.cctv-database.com/brands/) to find the models, then copy their ids from the camera page URLs into a `?ids=` link.
 - If a value looks wrong, open a **Correct an existing entry** issue from the [issue chooser](../issues/new/choose) with a link to the official source.
+
+_Screenshots taken October 2026; counts and layout may have changed since._

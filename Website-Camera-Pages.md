@@ -6,6 +6,9 @@ This page walks through what you'll find there, top to bottom. Every section is 
 
 ## Header
 
+![Top of a camera page (Hikvision DS-2CD2387G2-LU)](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/camera-page.png)
+
+
 - **Breadcrumb**: `Home › <Brand> › <Model>`. The brand links to that brand's page.
 - **Title**: brand and model, with a subtitle such as *4K UHD Outdoor Turret Camera* (resolution, environment, type).
 - **Status and NDAA chips** (top right, only when they apply):
@@ -62,6 +65,9 @@ Notes on a few rows:
 The record's `features` list, shown as tiles (for example *130 dB WDR*, *AcuSense human/vehicle classification*).
 
 ## Frigate / Integration
+
+![The Frigate / Integration section with the "Did this configuration work?" box](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/camera-frigate.png)
+
 
 This section depends on what the record has.
 
@@ -213,3 +219,5 @@ Any other unknown URL shows a *404 — Page not found* page. So a bookmarked or 
 ## Updates
 
 The website is rebuilt from the dataset on each release. A fix merged here shows up on the camera page after the next release and site update, not instantly.
+
+_Screenshots taken October 2026; counts and layout may have changed since._

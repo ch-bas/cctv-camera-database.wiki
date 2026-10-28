@@ -37,6 +37,9 @@ python3 -m http.server
 
 ### What you see
 
+![The offline viewer (docs/demo.html)](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/offline-viewer.png)
+
+
 A blue banner across the top reads *"This is an offline snapshot. For the latest version, visit cctv-database.com."* It's a reminder that the viewer shows whatever `cameras.json` you gave it, not live data.
 
 Below the header (with **+ Add camera**, which opens the add-camera issue form, and **★ GitHub**) is a stats bar: total cameras, brands, **4K+**, **WiFi**, **no subscription**, and **with configs**. Clicking **with configs** toggles the *Frigate compatible* filter.
@@ -120,6 +123,9 @@ The expected format is the standard aggregate: **one JSON array of camera record
 ---
 
 ## QA grid (`tools/qa.html`)
+
+![The QA grid (tools/qa.html)](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/qa-tool.png)
+
 
 A local preview and inconsistency spotter for anyone editing camera JSON. It shows the dataset as one wide table (one row per camera, one column per field) and highlights what looks missing or wrong, **before** you open a PR. The page header says it plainly: *"nothing leaves your machine"*.
 
@@ -212,3 +218,5 @@ The result shows "+n new ~n modified −n removed vs baseline". The **Δ** colum
 6. Run `npm run lint` too (the QA grid is a visual aid, not a replacement for the repo's checks), then open your PR.
 
 See [`CONTRIBUTING.md`](../blob/main/CONTRIBUTING.md) for the full contribution rules. The design notes behind both tools are in [`tools/plan-demo-and-tools.md`](../blob/main/tools/plan-demo-and-tools.md).
+
+_Screenshots taken October 2026; counts and layout may have changed since._

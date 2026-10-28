@@ -2,6 +2,9 @@ How to find cameras on [cctv-database.com](https://www.cctv-database.com/): the 
 
 ## The home page at a glance
 
+![The home page](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/home.png)
+
+
 From top to bottom, the [home page](https://www.cctv-database.com/) has:
 
 - **Search box**, with a row of example searches ("Try: Hikvision 4K, Dahua RTSP, WiFi PTZ, PoE, Frigate, ONVIF"). Clicking one fills in the search.
@@ -39,6 +42,9 @@ Model codes don't need their punctuation: `ds2cd2387g2lu` finds DS-2CD2387G2-LU.
 Because every word must match, `hikvision 4k` means "Hikvision **and** 4K". Search and the sidebar filters work together.
 
 ## The filter sidebar
+
+![Searching "turret 4k" with the filter sidebar on the left](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/home-search-filters.png)
+
 
 Each filter group is collapsed except **Brand**; click a heading to open it. A small badge on a collapsed heading shows how many options in it are ticked. Long groups show the first few options with **+ Show more** / **− Show less**. **Brand**, **Sensor Format** and **Market** have their own search box inside the group.
 
@@ -110,6 +116,9 @@ The table shows 50 cameras at a time in a scrollable box. Click **Load 50 more**
 
 ## The quick-view panel
 
+![The quick-view panel, opened by clicking a row](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/home-quick-view.png)
+
+
 Click anywhere on a row (other than the model link or the checkbox) to open a side panel with the camera's details, without leaving the list:
 
 - **Specs**: ID, type, environment, resolution, sensor, SoC, lens, field of view, PTZ/autotracking, night vision (range and lux figures), IP and impact ratings, power and power draw, end of sale / end of support, last verified.
@@ -159,6 +168,9 @@ On every page:
 
 ## The Brands page
 
+![The Brands page](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/brands.png)
+
+
 https://www.cctv-database.com/brands/ lists every brand, with totals for brands, cameras and cameras with configs.
 
 - **Search brands...** filters the list by name (`/` jumps to it). **Clear search** appears when nothing matches.
@@ -167,6 +179,9 @@ https://www.cctv-database.com/brands/ lists every brand, with totals for brands,
 - **Brand missing?** links to adding a camera. A new brand starts with a single camera; see the [FAQ](FAQ).
 
 ## A brand page
+
+![A brand page (Axis)](https://raw.githubusercontent.com/wiki/ch-bas/cctv-camera-database/images/brand-page.png)
+
 
 Each brand has a page at `https://www.cctv-database.com/brand/<slug>/`, for example https://www.cctv-database.com/brand/axis/.
 
@@ -186,3 +201,5 @@ Compare checkboxes, the column picker and CSV/JSON export are only on the home p
 ## Spotted a wrong spec?
 
 Open a **Correct an existing entry** issue from [the issue chooser](../issues/new/choose) with a link to the official source. Missing cameras go in an **Add a camera** issue. See [Reporting a Working Config](Reporting-a-Working-Config) to confirm a Frigate config works for you.
+
+_Screenshots taken October 2026; counts and layout may have changed since._
