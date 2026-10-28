@@ -139,7 +139,7 @@ ColorVu and Ultra265 in the same record cannot both be right.
   - `max_fps` is the frame rate at the **highest resolution**. Skip rows tagged "(High Frame Mode)", which some models list first.
   - An "ONVIF compliant" row alone doesn't prove RTSP support. RTSP must appear in the network protocol list.
   - Bispectral models list thermal and visual values in the same field, marked "(Thermal camera)" and "(Visual camera)".
-- **Stream path:** `/stream1` (main), `/stream2` (sub). Most ACTi records use RTSP port 7070.
+- **Stream path:** `/stream1` (main), `/stream2` (sub). Default RTSP port is **7070** on most firmware (V, A, S, C series) and **554** on newer models and the Z series; check the model's own firmware manual (linked from its ACTi product page under Resources).
 - **NDAA:** list-based. ACTi publishes a per-model list at acti.com/products/ndaa. Listed models are `true`; models not on it are recorded as `false`.
 
 ## Mobotix

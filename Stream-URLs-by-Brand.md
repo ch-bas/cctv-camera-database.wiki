@@ -34,7 +34,7 @@ Build the URL as `rtsp://{user}:{pass}@{ip}:{port}{path}`. `<N>` is the channel 
 
 | Brand | Port | Main stream | Sub stream |
 |---|---|---|---|
-| ACTi | 554 (current firmware) · 7070 (legacy) | `/stream1` | `/stream2` |
+| ACTi | **7070** (most models) · 554 (newer models, Z series) | `/stream1` | `/stream2` |
 | Amcrest / Dahua / Lorex | 554 | `/cam/realmonitor?channel=1&subtype=0` | `/cam/realmonitor?channel=1&subtype=1` |
 | ANNKE | 554 | `/H264/ch1/main/av_stream` | `/H264/ch1/sub/av_stream` |
 | Avigilon | 554 | `/defaultPrimary?streamType=u` | `/defaultSecondary?streamType=u` |
@@ -58,7 +58,7 @@ Build the URL as `rtsp://{user}:{pass}@{ip}:{port}{path}`. `<N>` is the channel 
 
 ### Brand notes
 
-- **ACTi**: current firmware defaults to RTSP port **554**; older (MPEG-4-era) models use **7070**, and most ACTi records in the dataset still use 7070 in their config. If one port doesn't answer, try the other. The access name (`stream1`) can be changed in the camera's web UI.
+- **ACTi**: the default RTSP port depends on the firmware platform. ACTi's manuals give **7070** for most models (V, A, S and C series) and **554** for newer models such as the A214/A426/A711/A713/A826/A95x/Q450/Q83 and the Z-series OEM line. Each camera's record uses the port its own manual states; if one doesn't answer, check the camera's Network page. The access name (`stream1`) can be changed in the camera's web UI.
 - **Hikvision**: the path number is `channel × 100 + stream` (101 = channel 1 main, 102 = channel 1 sub, 103 = third stream).
 - **Dahua and its OEMs** (Amcrest, Lorex, IC Realtime and many budget brands): `subtype=0` is main, `1` is sub, `2` is the third stream. If an unknown brand's camera answers on `/cam/realmonitor`, it's almost certainly Dahua-based.
 - **Hanwha**: `profile1` is MJPEG, `profile2` main and `profile3` sub on the default Wisenet profile layout.
