@@ -29,6 +29,7 @@ Retailer listings, forum posts and third-party reviews don't count as sources, h
 | **Avtron** AM-UMS030-MMR3 | Not documented anywhere; resolution unverifiable. |
 | **Inner Range** IR-V-C8S-100 (12MP 360° fisheye) | No full spec table published yet. |
 | **Siemens** CCIS1337 hybrid camera | No spec sheet. |
+| **Dahua** DH-PA269-L, DH-PT249-L | No official datasheet found. |
 
 About CAMEA: it is the confirmed maker of UnicamVELOCITY, which is unrelated to the Indian brand UNICAM. CAMEA's own datasheet for the camera, or a direct answer from CAMEA, would unblock it.
 
