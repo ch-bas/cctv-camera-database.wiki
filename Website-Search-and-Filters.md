@@ -53,6 +53,7 @@ The number next to each option is how many cameras you'd get by ticking it, give
 | Filter | What it does |
 |---|---|
 | **Brand** | Manufacturer. |
+| **Video Type** | `IP` or `Analog (coax)`. Hybrid cameras with both outputs count as both. Records with no connectivity listed appear under neither. |
 | **Sensor Size** | Sensor buckets: `1/1.8" or larger`, `1/2"–1/2.7"`, `1/2.8"–1/3"`, `Smaller than 1/3"`. Only cameras whose record states a sensor size appear here. |
 | **Sensor Format** | The exact optical format (`1/2.8"`, `1/1.8"`, `1"`…), largest first. |
 | **Type** | Form factor: bullet, dome, ptz, turret, box, and so on. |
