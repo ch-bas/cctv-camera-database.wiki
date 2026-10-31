@@ -54,6 +54,10 @@ The number next to each option is how many cameras you'd get by ticking it, give
 |---|---|
 | **Brand** | Manufacturer. |
 | **Video Type** | `IP` or `Analog (coax)`. Hybrid cameras with both outputs count as both. Records with no connectivity listed appear under neither. |
+| **Frame Rate** | `50+ fps`, `30–49 fps` or `Under 30 fps`, from the camera's maximum frame rate. |
+| **Field of View** | Panoramic, Wide, Standard or Narrow, from the horizontal angle. A varifocal lens counts at its widest. |
+| **Cold Rating** | `-20°C`, `-30°C` or `-40°C or colder`, from the lowest rated operating temperature. |
+| **Availability** | `Not discontinued` or `Discontinued`. Records with no status count as not discontinued. |
 | **Sensor Size** | Sensor buckets: `1/1.8" or larger`, `1/2"–1/2.7"`, `1/2.8"–1/3"`, `Smaller than 1/3"`. Only cameras whose record states a sensor size appear here. |
 | **Sensor Format** | The exact optical format (`1/2.8"`, `1/1.8"`, `1"`…), largest first. |
 | **Type** | Form factor: bullet, dome, ptz, turret, box, and so on. |
@@ -72,6 +76,10 @@ The number next to each option is how many cameras you'd get by ticking it, give
 - **Features** and **Integrations** are the exception: ticking several means the camera must have **all** of them (PoE **and** ONVIF **and** H.265).
 
 A few filters only match what the manufacturer actually states. **NDAA Compliant** matches only cameras recorded as compliant (an unknown status doesn't match), and **Local (No Cloud)** matches only cameras recorded as working locally. A missing value in the data means "not stated", not "no" (see the [FAQ](FAQ)).
+
+### Sharing a filtered list
+
+The address bar keeps your filters, search and sort order, so you can bookmark a filtered list or share it. **Copy link** in the results toolbar copies that address.
 
 ### Clearing filters
 
